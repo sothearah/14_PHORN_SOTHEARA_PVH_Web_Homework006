@@ -76,7 +76,7 @@ export default function CustomerPage() {
                 colSpan={4}
                 className="text-center text-muted-foreground"
               >
-                Not found!
+                No customer data available 
               </TableCell>
             </TableRow>
           ) : (
