@@ -12,6 +12,7 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
+import customersData from "@/data/customers.json";
 
 export default function CustomerPage() {
   const [customers, setCustomers] = useState([]);
@@ -20,16 +21,10 @@ export default function CustomerPage() {
   const [search, setSearch] = useState("");
 
   useEffect(() => {
-    fetch("https://homework-api.noevchanmakara.site/api/v1/customers")
-      .then((res) => res.json())
-      .then((data) => {
-        setCustomers(data.payload);
-        setLoading(false);
-      })
-      .catch((err) => {
-        setError(err.message);
-        setLoading(false);
-      });
+    // The class API (homework-api.noevchanmakara.site) no longer exists,
+    // so the page uses sample data in the same format.
+    setCustomers(customersData.payload);
+    setLoading(false);
   }, []);
 
   const filtered = customers.filter((c) =>

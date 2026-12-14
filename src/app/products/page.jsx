@@ -21,6 +21,7 @@ import {
   EmptyTitle,
 } from "@/components/ui/empty";
 import { Button } from "@/components/ui/button";
+import productsData from "@/data/products.json";
 
 export default function ProductsPage() {
   const [products, setProducts] = useState([]);
@@ -28,12 +29,10 @@ export default function ProductsPage() {
   const [search, setSearch] = useState("");
 
   useEffect(() => {
-    fetch("https://homework-api.noevchanmakara.site/api/v1/products")
-      .then((res) => res.json())
-      .then((data) => {
-        setProducts(data.payload);
-        setLoading(false);
-      });
+    // The class API (homework-api.noevchanmakara.site) no longer exists,
+    // so the page uses sample data in the same format.
+    setProducts(productsData.payload);
+    setLoading(false);
   }, []);
 
   if (loading) return <p className="p-6">Loading...</p>;

@@ -2,12 +2,11 @@ import Image from "next/image";
 import CustomerHomepageCardComponent from "../components/CustomerHomepageCardComponent";
 import ProductHomepageCardComponent from "../components/ProductHomepageCardComponent";
 import { AppSidebar } from "@/components/app-sidebar";
+// The class API (homework-api.noevchanmakara.site) no longer exists,
+// so the site uses sample data in the same format.
+import data from "@/data/customers.json";
 
-export default async function Home() {
-  const res = await fetch(
-    "https://homework-api.noevchanmakara.site/api/v1/customers",
-  );
-  const data = await res.json();
+export default function Home() {
   const customer = data.payload;
 
   return (

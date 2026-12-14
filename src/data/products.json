@@ -1,0 +1,13 @@
+{
+  "payload": [
+    { "productId": "a1f4c2e0-1b2d-4c3e-9f10-000000000001", "name": "MacBook Pro M5", "price": 1999, "description": "14-inch Liquid Retina XDR display, M5 chip, 16GB memory and 512GB SSD for pro workflows." },
+    { "productId": "a1f4c2e0-1b2d-4c3e-9f10-000000000002", "name": "MacBook Air M4", "price": 1099, "description": "Thin and light 13-inch laptop with all-day battery life and a fanless design." },
+    { "productId": "a1f4c2e0-1b2d-4c3e-9f10-000000000003", "name": "iPad Pro 13", "price": 1299, "description": "Ultra Retina tandem OLED display with Apple Pencil Pro support." },
+    { "productId": "a1f4c2e0-1b2d-4c3e-9f10-000000000004", "name": "iPhone 17 Pro", "price": 1099, "description": "Pro camera system, titanium design and the fastest chip in a smartphone." },
+    { "productId": "a1f4c2e0-1b2d-4c3e-9f10-000000000005", "name": "AirPods Pro 3", "price": 249, "description": "Active noise cancellation, adaptive audio and personalized spatial audio." },
+    { "productId": "a1f4c2e0-1b2d-4c3e-9f10-000000000006", "name": "Apple Watch Ultra 3", "price": 799, "description": "Rugged titanium case, precision GPS and up to 72 hours of battery life." },
+    { "productId": "a1f4c2e0-1b2d-4c3e-9f10-000000000007", "name": "Studio Display", "price": 1599, "description": "27-inch 5K Retina display with a 12MP Center Stage camera and studio-quality mics." },
+    { "productId": "a1f4c2e0-1b2d-4c3e-9f10-000000000008", "name": "Magic Keyboard", "price": 99, "description": "Wireless, rechargeable keyboard with Touch ID and a numeric keypad." },
+    { "productId": "a1f4c2e0-1b2d-4c3e-9f10-000000000009", "name": "Mac mini M4", "price": 599, "description": "Compact desktop with the M4 chip, front USB-C ports and Thunderbolt 4." }
+  ]
+}

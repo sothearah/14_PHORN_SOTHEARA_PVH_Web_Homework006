@@ -1,0 +1,12 @@
+{
+  "payload": [
+    { "customerId": "c7e2d9b4-5a61-4f0e-8b3a-000000000001", "firstName": "Dara", "lastName": "Sok", "birthDate": "1998-04-12", "moneySpent": 2450.5 },
+    { "customerId": "c7e2d9b4-5a61-4f0e-8b3a-000000000002", "firstName": "Sreyneang", "lastName": "Chan", "birthDate": "2001-09-03", "moneySpent": 1320 },
+    { "customerId": "c7e2d9b4-5a61-4f0e-8b3a-000000000003", "firstName": "Visal", "lastName": "Kim", "birthDate": "1995-01-27", "moneySpent": 4875.25 },
+    { "customerId": "c7e2d9b4-5a61-4f0e-8b3a-000000000004", "firstName": "Sophea", "lastName": "Long", "birthDate": "2000-06-18", "moneySpent": 689.99 },
+    { "customerId": "c7e2d9b4-5a61-4f0e-8b3a-000000000005", "firstName": "Rithy", "lastName": "Heng", "birthDate": "1997-11-30", "moneySpent": 3120 },
+    { "customerId": "c7e2d9b4-5a61-4f0e-8b3a-000000000006", "firstName": "Bopha", "lastName": "Meas", "birthDate": "2002-02-14", "moneySpent": 915.4 },
+    { "customerId": "c7e2d9b4-5a61-4f0e-8b3a-000000000007", "firstName": "Chenda", "lastName": "Ouk", "birthDate": "1999-07-08", "moneySpent": 1789.75 },
+    { "customerId": "c7e2d9b4-5a61-4f0e-8b3a-000000000008", "firstName": "Piseth", "lastName": "Nhem", "birthDate": "1996-12-21", "moneySpent": 5230 }
+  ]
+}
